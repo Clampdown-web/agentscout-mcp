@@ -1,5 +1,7 @@
 # AgentScout MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-clampdown-web-agentscout-mcp-ab5a732d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-clampdown-web-agentscout-mcp-ab5a732d)
+
 A free, public, read-only **remote MCP server** for [AgentScout](https://agentscouthq.com), a directory of **2,065+ AI agent tools and 276 MCP servers**. Point Claude, Cursor, VS Code or any MCP client at it and ask your assistant to find, compare and look up agent tools.
 
 - **Endpoint (Streamable HTTP):** `https://mcp.agentscouthq.com/mcp`
